@@ -1,0 +1,23 @@
+h2,h5{
+    align-items: center;
+    margin: auto;
+    justify-items: center;
+    font-weight: 600;
+color: rgb(12, 11, 11);
+}
+.container{
+    align-items: center;
+    justify-items: center;
+ 
+}
+.btn{
+    color: rgb(15, 15, 15);
+    width: 100px;
+    height: 20px;
+}
+.btn-primary{
+    width: 100px;
+    height: 30px;
+    background: black;
+    border-radius: 5px;
+}
